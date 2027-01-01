@@ -1,87 +1,95 @@
 {
 	"spider": "https://github.tbap.top/https://raw.githubusercontent.com/hoheiya9527/TvboxSelf/main/spider_backup/fan_270101;md5;aae4896ab748aeb227ecee8d63a92701",
 	"wallpaper": "http://www.kf666888.cn/api/tvbox/img",
-	"lives": [
-		{
-			"name": "直播",
-			"type": 0,
-			"url": "https://github.tbap.top/https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
-			"playerType": 1,
-			"ua": "okhttp/3.10.0",
-			"epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-			"logo": "https://live.fanmingming.com/tv/{name}.png"
-		}
-	],
+	"lives": [{
+		"name": "直播",
+		"type": 0,
+		"url": "https://github.tbap.top/https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+		"playerType": 1,
+		"ua": "okhttp/3.10.0",
+		"epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+		"logo": "https://live.fanmingming.com/tv/{name}.png"
+	}],
 	"remove_string": "公众号|神秘的哥哥们|叨观荐影|WX|微信|分享|太硬|弹幕",
 	"filter": "饭|4K|臻彩",
-	"sites": [
-		{
-			"key": "豆豆",
-			"name": "豆瓣推荐",
-			"type": 3,
-			"api": "csp_DouDouGuard",
-			"indexs": 1,
-			"searchable": 0,
-			"quickSearch": 1,
-			"filterable": 0
-		},
-		{
-			"key": "文采",
-			"name": "解析-极影",
-			"type": 3,
-			"api": "csp_JpysGuard",
-			"timeout": 10,
-			"playerType": 1,
-			"searchable": 1,
-			"quickSearch": 1,
-			"changeable": 1
-		},
-		{
-			"key": "玩偶",
-			"name": "云盘-玩偶",
-			"type": 3,
-			"api": "csp_WoGGGuard",
-			"timeout": 30,
-			"searchable": 1,
-			"quickSearch": 1,
-			"changeable": 0,
-			"ext": {
-				"Cloud-drive": "tvfan/Cloud-drive.txt"
-			}
-		},
-		{
-			"key": "UC",
-			"name": "云盘-UC",
-			"type": 3,
-			"api": "csp_UuSsGuard",
-			"searchable": 1,
-			"quickSearch": 1,
-			"changeable": 0,
-			"ext": {
-				"Cloud-drive": "tvfan/Cloud-drive.txt",
-				"from": "auto|4k"
-			}
-		},
-		{
-			"key": "奶酪",
-			"name": "解析-奶酪",
-			"type": 3,
-			"api": "csp_T4Guard",
-			"searchable": 1,
-			"quickSearch": 1,
-			"changeable": 0,
-			"ext": "rfOIzPkSUkANv6AT2prC8en3+Trbx4jq3i8iepe3AAlFJlcJ8nEyo7U0Zv5Ly99uvDeRbsAQwngm4DhwCew4GZ2NpO2FWja5GbiLw/2+VyOxmwVkfRMWv4r7F0yFFcgHZdBu8XhZS17qCOz4hFXmThTNJJ6r6izqIDiy35MRVt1r5SFVFYMtnUTQrp+ZBiYW36CCI5fykR7RtA1QQQjazGJoVUFvZT57WbmPsbmEq4PL3sG/d+4AaXHujcfaLgOj2edXRYrRLyZgRDXu5rPlrch5yOPchlAyQA15/MbFhVwQeGBiKp/Ol0PSYQ0L1LYiplgqx0aqcFWB3SSrfadD1ta+PdJhQi6Ns55eNKyCrQIerEX3CWe/XK76nWvQ56ODrocvbicwZNeFBEManAuunz1sNQ2DrzHETbmz4uIhIKURTSi2DzPpheVx1xMUpM0KdwYvDStMdYpN338GiDAa0ljQjoKl4a1pZL7G+94WHpgTaMYHOYBZQWdjR4LFZ8IbYaWLmbViXGQ0Q1467upx9DPMuiXhyvxJcKCd25sXD7kQb7RxdFMuy0DUzXHYRuD9"
-		},
-		{
-			"key": "荐片",
-			"name": "解析-荐片",
-			"type": 3,
-			"api": "csp_JPJGuard",
-			"timeout": 10,
-			"playerType": 1,
-			"searchable": 1,
-			"quickSearch": 1,
-			"changeable": 0
+	"sites": [{
+		"key": "豆豆",
+		"name": "豆瓣推荐",
+		"type": 3,
+		"api": "csp_DouDouGuard",
+		"indexs": 1,
+		"searchable": 0,
+		"quickSearch": 1,
+		"filterable": 0
+	},
+	{
+		"key": "文采",
+		"name": "解析-极影",
+		"type": 3,
+		"api": "csp_JpysGuard",
+		"timeout": 10,
+		"playerType": 1,
+		"searchable": 1,
+		"quickSearch": 1,
+		"changeable": 1
+	},
+	{
+		"key": "玩偶",
+		"name": "云盘-玩偶",
+		"type": 3,
+		"api": "csp_WoGGGuard",
+		"timeout": 30,
+		"searchable": 1,
+		"quickSearch": 1,
+		"changeable": 0,
+		"ext": {
+			"Cloud-drive": "tvfan/Cloud-drive.txt"
 		}
-	]
+	},
+	{
+		"key": "UC",
+		"name": "云盘-UC",
+		"type": 3,
+		"api": "csp_UuSsGuard",
+		"searchable": 1,
+		"quickSearch": 1,
+		"changeable": 0,
+		"ext": {
+			"Cloud-drive": "tvfan/Cloud-drive.txt",
+			"from": "auto|4k"
+		}
+	},
+	{
+		"key": "BpanSo",
+		"name": "云盘-嘟嘟",
+		"type": 3,
+		"api": "csp_BpanSoGuard",
+		"searchable": 1,
+		"quickSearch": 1,
+		"changeable": 0,
+		"ext": {
+			"Cloud-drive": "tvfan/Cloud-drive.txt"
+		}
+	},
+	{
+		"key": "奶酪",
+		"name": "解析-奶酪",
+		"type": 3,
+		"api": "csp_T4Guard",
+		"searchable": 1,
+		"quickSearch": 1,
+		"changeable": 0,
+		"ext": "rfOIzPkSUkANv6AT2prC8en3+Trbx4jq3i8iepe3AAlFJlcJ8nEyo7U0Zv5Ly99uvDeRbsAQwngm4DhwCew4GZ2NpO2FWja5GbiLw/2+VyOxmwVkfRMWv4r7F0yFFcgHZdBu8XhZS17qCOz4hFXmThTNJJ6r6izqIDiy35MRVt1r5SFVFYMtnUTQrp+ZBiYW36CCI5fykR7RtA1QQQjazGJoVUFvZT57WbmPsbmEq4PL3sG/d+4AaXHujcfaLgOj2edXRYrRLyZgRDXu5rPlrch5yOPchlAyQA15/MbFhVwQeGBiKp/Ol0PSYQ0L1LYiplgqx0aqcFWB3SSrfadD1ta+PdJhQi6Ns55eNKyCrQIerEX3CWe/XK76nWvQ56ODrocvbicwZNeFBEManAuunz1sNQ2DrzHETbmz4uIhIKURTSi2DzPpheVx1xMUpM0KdwYvDStMdYpN338GiDAa0ljQjoKl4a1pZL7G+94WHpgTaMYHOYBZQWdjR4LFZ8IbYaWLmbViXGQ0Q1467upx9DPMuiXhyvxJcKCd25sXD7kQb7RxdFMuy0DUzXHYRuD9"
+	},
+	{
+		"key": "荐片",
+		"name": "解析-荐片",
+		"type": 3,
+		"api": "csp_JPJGuard",
+		"timeout": 10,
+		"playerType": 1,
+		"searchable": 1,
+		"quickSearch": 1,
+		"changeable": 0
+	}]
 }
